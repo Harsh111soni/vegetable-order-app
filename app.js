@@ -15,7 +15,8 @@ app.use(express.static('public')); // Serve static files from the 'public' direc
 // Connect to MongoDB
 const connectToDatabase = async () => {
     try {
-        await mongoose.connect('mongodb://localhost:27017/vegetable_order_app', {
+        
+        await mongoose.connect('mongodb+srv://harsh321:harsh@cluster0.ic5ngw0.mongodb.net/vegetable_order_app', {
             useNewUrlParser: true,
             useUnifiedTopology: true,
         });
